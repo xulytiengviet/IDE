@@ -27,3 +27,6 @@ Core test function executed in authoring JS runtime; run Node test in CI and nat
 `node cli.cjs pipeline examples/pipeline.json input.txt`. Stages are explicitly selected by stable task ID and options. Maximum 16 steps. Only text-producing stages can feed another stage; unsupported/incompatible stops the pipeline with exit 3, no partial success claim. Original input retained. Each stage records its own input offsets; alignment across changed representations is not implicit. Offset lookup is linear in input length plus emitted tokens. Example pipeline is NFC -> case normalization -> keyword-frequency baseline.
 
 Catalog is an inventory, not 1500 implemented models; overlapping topics retained. Speech metrics compare supplied transcripts only, case/punctuation retained, empty references rejected. Native IDE/VSIX build is separate.
+
+## Web Workbench
+[ViIDE](https://xulytiengviet.github.io/IDE/) loads the same catalog and core.js as CLI/extension (core.cjs is the CommonJS compatibility shim). Local: from repository root run `python -m http.server 8000`, then open http://localhost:8000/. Browser processes input locally; optional Google Fonts requests do not contain text input. Pages workflow deploys only selected public files. Settings → Pages → Source: GitHub Actions if not enabled.

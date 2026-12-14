@@ -1,0 +1,16 @@
+'use strict';
+(async()=>{
+const $=id=>document.getElementById(id),node=(tag,t)=>{const e=document.createElement(tag);e.textContent=t;return e},option=(v,t)=>{const e=node('option',t);e.value=v;return e};
+let data;try{const r=await fetch('viide/nlp/catalog.json');if(!r.ok)throw Error('HTTP '+r.status);data=await r.json();}catch(e){$('stats').textContent='Không nạp được danh mục: '+e.message;return;}
+const {tasks,groups}=data,active=tasks.filter(t=>t.status==='baseline');
+$('stats').replaceChildren(...[[tasks.length,'Tác vụ'],[Object.keys(groups).length,'Nhóm'],[active.length,'Baseline'],[tasks.length-active.length,'Chưa triển khai']].map(([n,t])=>{const d=node('div','');d.append(node('strong',n),node('span',t));return d}));
+for(const [id,t] of Object.entries(groups))$('group').append(option(id,id+' · '+t));
+for(const t of active)$('task').append(option(t.id,t.id+' · '+t.title));
+const fold=s=>s.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d');let page=0;const size=25;
+function render(){const q=fold($('search').value.trim()),g=$('group').value,s=$('status').value;const found=tasks.filter(t=>(!g||t.group===g)&&(!s||t.status===s)&&fold(t.id+' '+t.title).includes(q));const pages=Math.max(1,Math.ceil(found.length/size));page=Math.min(Math.max(page,0),pages-1);$('summary').textContent=found.length+' tác vụ phù hợp';$('rows').replaceChildren(...found.slice(page*size,(page+1)*size).map(t=>{const row=node('tr','');for(const v of [t.id,t.group,t.title,t.status==='baseline'?'Baseline':'Chưa triển khai'])row.append(node('td',v));return row}));$('page').textContent=(page+1)+' / '+pages;$('prev').disabled=page===0;$('next').disabled=page+1>=pages;}
+for(const id of ['search','group','status'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=0;render()});$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};render();
+let result=null;function controls(){const task=tasks.find(t=>t.id===$('task').value);$('refLabel').hidden=!task||!['asr-wer','asr-cer'].includes(task.method);$('modeLabel').hidden=task?.method!=='case-normalization';}
+$('task').onchange=controls;controls();
+$('run').onclick=()=>{result=null;$('download').disabled=true;try{const task=tasks.find(t=>t.id===$('task').value),raw=$('input').value;const options=task?.method==='case-normalization'?{mode:$('mode').value}:['asr-wer','asr-cer'].includes(task?.method)?{reference:$('reference').value}:{};result=$('task').value==='pipeline'?ViIDECore.pipeline(tasks,[{id:'VI-007'},{id:'VI-009'},{id:'VI-221'}],raw):task?ViIDECore.execute(task,raw,options):ViIDECore.inspect(raw);$('output').textContent=JSON.stringify(result,null,2);$('download').disabled=false;}catch(e){$('output').textContent='Lỗi: '+e.message;}};
+$('download').onclick=()=>{if(!result)return;const url=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'})),a=node('a','');a.href=url;a.download='viide-result.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+})();

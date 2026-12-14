@@ -21,3 +21,5 @@ jobs:
       - run: node --check viide/nlp/adapters.cjs
       - run: node --check viide/nlp/cli.cjs
       - run: node --check viide/nlp/extension.cjs
+      - run: node --check viide/nlp/core.js
+      - run: node --check viide/nlp/web/app.js

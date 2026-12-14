@@ -1,0 +1,38 @@
+name: ViIDE Pages
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'viide/nlp/**', '.github/workflows/viide-pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: viide-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node viide/nlp/test.cjs
+      - run: |
+          mkdir -p _site/viide/nlp/web
+          cp index.html LICENSE.txt NOTICE.txt _site/
+          cp viide/nlp/{catalog.json,core.js} _site/viide/nlp/
+          cp viide/nlp/web/{style.css,app.js} _site/viide/nlp/web/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
