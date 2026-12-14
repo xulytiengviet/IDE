@@ -12,7 +12,7 @@ try{
     case 'pipeline':out=pipeline(tasks,JSON.parse(fs.readFileSync(args[0],'utf8')),read(args[1]));break;
     case 'convert':out=convert(args[0],read(args[2]),args[1]);break;
     case 'v':out=vCommand(args[0],args[1],args[2]);break;
-    default:throw Error('Usage: list [A-I] | pipeline steps.json [file|-] | inspect [file|-] | run VI-007 [file|-] [options JSON] | convert converter.js cqn|cvn|cvss [file|-] | v trusted-V-root doctor|check|ast|convert|translate|run|fmt [file]');
+    default:throw Error('Usage: list [A-O] | pipeline steps.json [file|-] | inspect [file|-] | run VI-007 [file|-] [options JSON] | convert converter.js cqn|cvn|cvss [file|-] | v trusted-V-root doctor|check|ast|convert|translate|run|fmt [file]');
   }
   console.log(JSON.stringify(out,null,2));
   if(out.status==='unsupported'||out.status==='incompatible')process.exitCode=3;

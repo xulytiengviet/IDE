@@ -2,7 +2,7 @@
   "name": "viide-nlp-core",
   "displayName": "ViIDE NLP Core",
   "publisher": "xulytiengviet",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "engines": {
     "vscode": "^1.85.0"
   },
@@ -19,7 +19,7 @@
       },
       {
         "command": "viide.task",
-        "title": "ViIDE: Chạy tác vụ NLP (500)"
+        "title": "ViIDE: Chạy tác vụ NLP (1500)"
       }
     ],
     "menus": {
