@@ -1,0 +1,25 @@
+name: ViIDE NLP core
+on:
+  push:
+    paths: ['viide/nlp/**', '.github/workflows/viide-nlp.yml']
+  pull_request:
+    paths: ['viide/nlp/**', '.github/workflows/viide-nlp.yml']
+permissions:
+  contents: read
+jobs:
+  core:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node viide/nlp/test.cjs
+      - run: node --check viide/nlp/adapters.cjs
+      - run: node --check viide/nlp/cli.cjs
+      - run: node --check viide/nlp/extension.cjs
+      - run: node --check viide/nlp/core.js
+      - run: node --check viide/nlp/web/app.js

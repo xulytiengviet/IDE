@@ -1,0 +1,42 @@
+{
+  "name": "viide-nlp-core",
+  "displayName": "ViIDE NLP Core",
+  "publisher": "xulytiengviet",
+  "version": "0.1.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./extension.cjs",
+  "activationEvents": [
+    "onCommand:viide.inspect",
+    "onCommand:viide.task"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "viide.inspect",
+        "title": "ViIDE: Phân tích Unicode tiếng Việt"
+      },
+      {
+        "command": "viide.task",
+        "title": "ViIDE: Chạy tác vụ NLP (1500)"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "viide.inspect",
+          "group": "navigation"
+        },
+        {
+          "command": "viide.task",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test.cjs"
+  },
+  "license": "Apache-2.0"
+}

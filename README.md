@@ -1,3 +1,11 @@
+# ViIDE NLP Core — 1.500 tác vụ tiếng Việt
+
+[Phòng nghiên cứu ViIDE](https://xulytiengviet.github.io/IDE/) · [Mã nguồn NLP](viide/nlp/) · [Danh mục](viide/nlp/catalog.json)
+
+ViIDE v0.1.1: 1.500 mục, 15 nhóm, 8 baseline; 1.492 mục đang chờ thuật toán. Phần dưới giữ nguyên tài liệu nền tảng RSCode.
+
+---
+
 <p align="center">
   <img src="port/assets/icon.png" alt="" width="128" height="128">
 </p>
