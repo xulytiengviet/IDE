@@ -1,0 +1,4006 @@
+{
+  "schema": "viide.catalog/1",
+  "source": "User supplied 500 Vietnamese NLP tasks, 2026-12-14",
+  "tasks": [
+    {
+      "id": "VI-001",
+      "number": 1,
+      "group": "A",
+      "title": "Tách từ tiếng Việt (word segmentation) tổng quát",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-002",
+      "number": 2,
+      "group": "A",
+      "title": "Tách từ cho văn bản mạng xã hội (teencode, viết tắt)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-003",
+      "number": 3,
+      "group": "A",
+      "title": "Tách từ cho văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-004",
+      "number": 4,
+      "group": "A",
+      "title": "Tách từ cho văn bản y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-005",
+      "number": 5,
+      "group": "A",
+      "title": "Tách từ cho văn bản lịch sử / cổ điển",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-006",
+      "number": 6,
+      "group": "A",
+      "title": "Tách từ cho văn bản có code-switching Anh–Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-007",
+      "number": 7,
+      "group": "A",
+      "title": "Chuẩn hóa Unicode tiếng Việt",
+      "status": "baseline",
+      "method": "unicode-nfc"
+    },
+    {
+      "id": "VI-008",
+      "number": 8,
+      "group": "A",
+      "title": "Chuẩn hóa dấu câu tiếng Việt",
+      "status": "baseline",
+      "method": "punctuation-spacing"
+    },
+    {
+      "id": "VI-009",
+      "number": 9,
+      "group": "A",
+      "title": "Chuẩn hóa viết hoa / viết thường",
+      "status": "baseline",
+      "method": "case-normalization"
+    },
+    {
+      "id": "VI-010",
+      "number": 10,
+      "group": "A",
+      "title": "Chuẩn hóa teencode",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-011",
+      "number": 11,
+      "group": "A",
+      "title": "Chuẩn hóa từ viết tắt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-012",
+      "number": 12,
+      "group": "A",
+      "title": "Chuẩn hóa tiếng lóng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-013",
+      "number": 13,
+      "group": "A",
+      "title": "Sửa lỗi chính tả không dấu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-014",
+      "number": 14,
+      "group": "A",
+      "title": "Sửa lỗi chính tả có dấu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-015",
+      "number": 15,
+      "group": "A",
+      "title": "Sửa lỗi gõ dấu sai vị trí",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-016",
+      "number": 16,
+      "group": "A",
+      "title": "Sửa lỗi nhầm lẫn hỏi – ngã",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-017",
+      "number": 17,
+      "group": "A",
+      "title": "Sửa lỗi nhầm lẫn n – l, tr – ch, s – x",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-018",
+      "number": 18,
+      "group": "A",
+      "title": "Sửa lỗi chính tả trong văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-019",
+      "number": 19,
+      "group": "A",
+      "title": "Sửa lỗi chính tả trong văn bản y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-020",
+      "number": 20,
+      "group": "A",
+      "title": "Sửa lỗi chính tả trong tin nhắn / chat",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-021",
+      "number": 21,
+      "group": "A",
+      "title": "Phát hiện lỗi chính tả (spelling error detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-022",
+      "number": 22,
+      "group": "A",
+      "title": "Gợi ý sửa lỗi chính tả (spelling correction suggestion)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-023",
+      "number": 23,
+      "group": "A",
+      "title": "Chuẩn hóa ngày tháng năm tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-024",
+      "number": 24,
+      "group": "A",
+      "title": "Chuẩn hóa số tiền / đơn vị tiền tệ",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-025",
+      "number": 25,
+      "group": "A",
+      "title": "Chuẩn hóa địa chỉ Việt Nam",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-026",
+      "number": 26,
+      "group": "A",
+      "title": "Chuẩn hóa số điện thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-027",
+      "number": 27,
+      "group": "A",
+      "title": "Chuẩn hóa biển số xe",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-028",
+      "number": 28,
+      "group": "A",
+      "title": "Chuẩn hóa mã số thuế / CCCD",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-029",
+      "number": 29,
+      "group": "A",
+      "title": "Nhận diện ngôn ngữ (language detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-030",
+      "number": 30,
+      "group": "A",
+      "title": "Phân biệt tiếng Việt với các ngôn ngữ dùng chung chữ Latin",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-031",
+      "number": 31,
+      "group": "A",
+      "title": "Phát hiện câu song ngữ Anh–Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-032",
+      "number": 32,
+      "group": "A",
+      "title": "Phân đoạn câu tiếng Việt (sentence boundary detection)",
+      "status": "baseline",
+      "method": "sentence-segmentation-intl"
+    },
+    {
+      "id": "VI-033",
+      "number": 33,
+      "group": "A",
+      "title": "Phân đoạn câu trong văn bản không có dấu câu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-034",
+      "number": 34,
+      "group": "A",
+      "title": "Phân đoạn câu trong văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-035",
+      "number": 35,
+      "group": "A",
+      "title": "Phân đoạn câu trong văn bản y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-036",
+      "number": 36,
+      "group": "A",
+      "title": "Tách đoạn văn (paragraph segmentation)",
+      "status": "baseline",
+      "method": "paragraph-segmentation"
+    },
+    {
+      "id": "VI-037",
+      "number": 37,
+      "group": "A",
+      "title": "Phân đoạn chủ đề (topic segmentation / text segmentation)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-038",
+      "number": 38,
+      "group": "A",
+      "title": "Phân đoạn văn bản tin tức theo chủ đề",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-039",
+      "number": 39,
+      "group": "A",
+      "title": "Phân đoạn văn bản pháp lý theo điều khoản",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-040",
+      "number": 40,
+      "group": "A",
+      "title": "Phân đoạn hội thoại (dialogue segmentation)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-041",
+      "number": 41,
+      "group": "A",
+      "title": "Nhận diện ranh giới từ ghép tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-042",
+      "number": 42,
+      "group": "A",
+      "title": "Nhận diện từ láy",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-043",
+      "number": 43,
+      "group": "A",
+      "title": "Nhận diện từ đồng âm khác nghĩa",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-044",
+      "number": 44,
+      "group": "A",
+      "title": "Nhận diện từ đa nghĩa (polysemy detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-045",
+      "number": 45,
+      "group": "A",
+      "title": "Nhận diện từ mượn tiếng Anh trong văn bản Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-046",
+      "number": 46,
+      "group": "A",
+      "title": "Nhận diện từ cổ / từ địa phương",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-047",
+      "number": 47,
+      "group": "A",
+      "title": "Nhận diện phương ngữ Bắc – Trung – Nam",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-048",
+      "number": 48,
+      "group": "A",
+      "title": "Nhận diện văn phong nói vs. viết",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-049",
+      "number": 49,
+      "group": "A",
+      "title": "Nhận diện văn bản quảng cáo vs. tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-050",
+      "number": 50,
+      "group": "A",
+      "title": "Nhận diện văn bản do con người vs. máy sinh",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-051",
+      "number": 51,
+      "group": "A",
+      "title": "Phát hiện văn bản sao chép / đạo văn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-052",
+      "number": 52,
+      "group": "A",
+      "title": "Phát hiện văn bản song song (parallel text detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-053",
+      "number": 53,
+      "group": "A",
+      "title": "Căn chỉnh câu song ngữ (sentence alignment)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-054",
+      "number": 54,
+      "group": "A",
+      "title": "Căn chỉnh từ song ngữ (word alignment)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-055",
+      "number": 55,
+      "group": "A",
+      "title": "Xây dựng từ điển đồng nghĩa tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-056",
+      "number": 56,
+      "group": "A",
+      "title": "Xây dựng từ điển trái nghĩa tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-057",
+      "number": 57,
+      "group": "A",
+      "title": "Xây dựng WordNet tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-058",
+      "number": 58,
+      "group": "A",
+      "title": "Nhận diện cụm danh từ (noun phrase chunking)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-059",
+      "number": 59,
+      "group": "A",
+      "title": "Nhận diện cụm động từ (verb phrase chunking)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-060",
+      "number": 60,
+      "group": "A",
+      "title": "Nhận diện cụm giới từ (prepositional phrase chunking)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-061",
+      "number": 61,
+      "group": "B",
+      "title": "Gán nhãn từ loại (POS tagging) tổng quát",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-062",
+      "number": 62,
+      "group": "B",
+      "title": "POS tagging cho văn bản mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-063",
+      "number": 63,
+      "group": "B",
+      "title": "POS tagging cho văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-064",
+      "number": 64,
+      "group": "B",
+      "title": "POS tagging cho văn bản y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-065",
+      "number": 65,
+      "group": "B",
+      "title": "POS tagging cho văn bản lịch sử",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-066",
+      "number": 66,
+      "group": "B",
+      "title": "POS tagging cho câu có code-switching",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-067",
+      "number": 67,
+      "group": "B",
+      "title": "Gán nhãn từ loại mức độ chi tiết (fine-grained POS)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-068",
+      "number": 68,
+      "group": "B",
+      "title": "Gán nhãn hình thái từ (morphological tagging)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-069",
+      "number": 69,
+      "group": "B",
+      "title": "Phân tích cú pháp phụ thuộc (dependency parsing) tổng quát",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-070",
+      "number": 70,
+      "group": "B",
+      "title": "Dependency parsing cho văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-071",
+      "number": 71,
+      "group": "B",
+      "title": "Dependency parsing cho văn bản y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-072",
+      "number": 72,
+      "group": "B",
+      "title": "Dependency parsing cho câu dài, phức tạp",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-073",
+      "number": 73,
+      "group": "B",
+      "title": "Phân tích cú pháp thành phần (constituency parsing)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-074",
+      "number": 74,
+      "group": "B",
+      "title": "Phân tích cú pháp bề mặt (shallow parsing / chunking)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-075",
+      "number": 75,
+      "group": "B",
+      "title": "Phân tích cú pháp theo ngữ đoạn (phrase-structure parsing)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-076",
+      "number": 76,
+      "group": "B",
+      "title": "Phân tích cú pháp liên kết (link grammar parsing)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-077",
+      "number": 77,
+      "group": "B",
+      "title": "Phân tích cú pháp chuyển đổi (transition-based parsing)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-078",
+      "number": 78,
+      "group": "B",
+      "title": "Phân tích cú pháp đồ thị (graph-based parsing)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-079",
+      "number": 79,
+      "group": "B",
+      "title": "Phân tích cú pháp tiếng Việt không dấu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-080",
+      "number": 80,
+      "group": "B",
+      "title": "Phân tích cú pháp câu hỏi tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-081",
+      "number": 81,
+      "group": "B",
+      "title": "Phân tích cú pháp câu mệnh lệnh",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-082",
+      "number": 82,
+      "group": "B",
+      "title": "Phân tích cú pháp câu điều kiện",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-083",
+      "number": 83,
+      "group": "B",
+      "title": "Gán nhãn vai trò ngữ nghĩa (semantic role labeling – SRL)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-084",
+      "number": 84,
+      "group": "B",
+      "title": "SRL cho văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-085",
+      "number": 85,
+      "group": "B",
+      "title": "SRL cho văn bản y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-086",
+      "number": 86,
+      "group": "B",
+      "title": "SRL cho câu bị động",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-087",
+      "number": 87,
+      "group": "B",
+      "title": "Phân tích ngữ nghĩa sâu (deep semantic parsing)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-088",
+      "number": 88,
+      "group": "B",
+      "title": "Phân tích ngữ nghĩa bề mặt (shallow semantic parsing)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-089",
+      "number": 89,
+      "group": "B",
+      "title": "Phân tích ngữ nghĩa theo khung (frame semantics)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-090",
+      "number": 90,
+      "group": "B",
+      "title": "Phân tích ngữ nghĩa phân bố (distributional semantics)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-091",
+      "number": 91,
+      "group": "B",
+      "title": "Nhận diện quan hệ ngữ nghĩa giữa các từ",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-092",
+      "number": 92,
+      "group": "B",
+      "title": "Nhận diện quan hệ đồng nghĩa",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-093",
+      "number": 93,
+      "group": "B",
+      "title": "Nhận diện quan hệ trái nghĩa",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-094",
+      "number": 94,
+      "group": "B",
+      "title": "Nhận diện quan hệ bao hàm (hyponymy)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-095",
+      "number": 95,
+      "group": "B",
+      "title": "Nhận diện quan hệ bộ phận – tổng thể (meronymy)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-096",
+      "number": 96,
+      "group": "B",
+      "title": "Nhận diện quan hệ nhân quả",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-097",
+      "number": 97,
+      "group": "B",
+      "title": "Nhận diện quan hệ thời gian",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-098",
+      "number": 98,
+      "group": "B",
+      "title": "Nhận diện quan hệ không gian",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-099",
+      "number": 99,
+      "group": "B",
+      "title": "Nhận diện quan hệ so sánh",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-100",
+      "number": 100,
+      "group": "B",
+      "title": "Nhận diện quan hệ tương phản",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-101",
+      "number": 101,
+      "group": "B",
+      "title": "Nhận diện quan hệ mục đích",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-102",
+      "number": 102,
+      "group": "B",
+      "title": "Nhận diện quan hệ điều kiện – kết quả",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-103",
+      "number": 103,
+      "group": "B",
+      "title": "Nhận diện quan hệ liệt kê",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-104",
+      "number": 104,
+      "group": "B",
+      "title": "Nhận diện quan hệ giải thích",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-105",
+      "number": 105,
+      "group": "B",
+      "title": "Nhận diện quan hệ minh họa",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-106",
+      "number": 106,
+      "group": "B",
+      "title": "Nhận diện quan hệ quy chiếu (coreference resolution)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-107",
+      "number": 107,
+      "group": "B",
+      "title": "Coreference resolution cho đại từ nhân xưng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-108",
+      "number": 108,
+      "group": "B",
+      "title": "Coreference resolution cho cụm danh từ",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-109",
+      "number": 109,
+      "group": "B",
+      "title": "Coreference resolution trong văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-110",
+      "number": 110,
+      "group": "B",
+      "title": "Coreference resolution trong hội thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-111",
+      "number": 111,
+      "group": "B",
+      "title": "Nhận diện liên kết thực thể (entity linking)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-112",
+      "number": 112,
+      "group": "B",
+      "title": "Entity linking với Wikipedia tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-113",
+      "number": 113,
+      "group": "B",
+      "title": "Entity linking với Wikidata",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-114",
+      "number": 114,
+      "group": "B",
+      "title": "Nhận diện thực thể có tên (NER) tổng quát",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-115",
+      "number": 115,
+      "group": "B",
+      "title": "NER cho tên người Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-116",
+      "number": 116,
+      "group": "B",
+      "title": "NER cho tên địa danh Việt Nam",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-117",
+      "number": 117,
+      "group": "B",
+      "title": "NER cho tên tổ chức / cơ quan",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-118",
+      "number": 118,
+      "group": "B",
+      "title": "NER cho sản phẩm / thương hiệu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-119",
+      "number": 119,
+      "group": "B",
+      "title": "NER cho thuốc / bệnh lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-120",
+      "number": 120,
+      "group": "B",
+      "title": "NER cho văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-121",
+      "number": 121,
+      "group": "B",
+      "title": "NER cho văn bản tài chính – ngân hàng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-122",
+      "number": 122,
+      "group": "B",
+      "title": "NER lồng nhau (nested NER)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-123",
+      "number": 123,
+      "group": "B",
+      "title": "NER đa từ (multi-word NER)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-124",
+      "number": 124,
+      "group": "B",
+      "title": "NER trên văn bản mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-125",
+      "number": 125,
+      "group": "B",
+      "title": "NER trên văn bản không dấu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-126",
+      "number": 126,
+      "group": "B",
+      "title": "NER trên văn bản có lỗi chính tả",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-127",
+      "number": 127,
+      "group": "B",
+      "title": "NER trên văn bản ASR (nhiễu)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-128",
+      "number": 128,
+      "group": "B",
+      "title": "NER trên văn bản OCR (nhiễu)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-129",
+      "number": 129,
+      "group": "B",
+      "title": "Phát hiện thực thể mới (emerging entity detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-130",
+      "number": 130,
+      "group": "B",
+      "title": "Chuẩn hóa thực thể (entity normalization)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-131",
+      "number": 131,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản (topic classification)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-132",
+      "number": 132,
+      "group": "C",
+      "title": "Phân loại chủ đề tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-133",
+      "number": 133,
+      "group": "C",
+      "title": "Phân loại chủ đề mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-134",
+      "number": 134,
+      "group": "C",
+      "title": "Phân loại chủ đề diễn đàn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-135",
+      "number": 135,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-136",
+      "number": 136,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-137",
+      "number": 137,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản giáo dục",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-138",
+      "number": 138,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản khoa học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-139",
+      "number": 139,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản tài chính",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-140",
+      "number": 140,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản thể thao",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-141",
+      "number": 141,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản giải trí",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-142",
+      "number": 142,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản du lịch",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-143",
+      "number": 143,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản ẩm thực",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-144",
+      "number": 144,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản công nghệ",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-145",
+      "number": 145,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản môi trường",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-146",
+      "number": 146,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản chính trị",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-147",
+      "number": 147,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản tôn giáo",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-148",
+      "number": 148,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản luật giao thông",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-149",
+      "number": 149,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản luật lao động",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-150",
+      "number": 150,
+      "group": "C",
+      "title": "Phân loại chủ đề văn bản luật doanh nghiệp",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-151",
+      "number": 151,
+      "group": "C",
+      "title": "Phân tích cảm xúc nhị phân (tích cực / tiêu cực)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-152",
+      "number": 152,
+      "group": "C",
+      "title": "Phân tích cảm xúc đa lớp (rất tiêu cực → rất tích cực)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-153",
+      "number": 153,
+      "group": "C",
+      "title": "Phân tích cảm xúc theo khía cạnh (aspect-based sentiment analysis – ABSA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-154",
+      "number": 154,
+      "group": "C",
+      "title": "ABSA cho miền nhà hàng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-155",
+      "number": 155,
+      "group": "C",
+      "title": "ABSA cho miền khách sạn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-156",
+      "number": 156,
+      "group": "C",
+      "title": "ABSA cho miền điện thoại / công nghệ",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-157",
+      "number": 157,
+      "group": "C",
+      "title": "ABSA cho miền du lịch",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-158",
+      "number": 158,
+      "group": "C",
+      "title": "ABSA cho miền giáo dục",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-159",
+      "number": 159,
+      "group": "C",
+      "title": "ABSA cho miền y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-160",
+      "number": 160,
+      "group": "C",
+      "title": "ABSA cho miền ngân hàng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-161",
+      "number": 161,
+      "group": "C",
+      "title": "ABSA cho đánh giá sản phẩm thương mại điện tử",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-162",
+      "number": 162,
+      "group": "C",
+      "title": "ABSA đa miền (multi-domain ABSA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-163",
+      "number": 163,
+      "group": "C",
+      "title": "ABSA theo thực thể mục tiêu (targeted ABSA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-164",
+      "number": 164,
+      "group": "C",
+      "title": "ABSA theo khía cạnh ngầm (implicit aspect ABSA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-165",
+      "number": 165,
+      "group": "C",
+      "title": "ABSA có phân tích mức độ (ordinal ABSA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-166",
+      "number": 166,
+      "group": "C",
+      "title": "ABSA có phát hiện mỉa mai",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-167",
+      "number": 167,
+      "group": "C",
+      "title": "Phân tích cảm xúc theo thực thể (entity-level sentiment)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-168",
+      "number": 168,
+      "group": "C",
+      "title": "Phân tích cảm xúc theo câu (sentence-level sentiment)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-169",
+      "number": 169,
+      "group": "C",
+      "title": "Phân tích cảm xúc theo tài liệu (document-level sentiment)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-170",
+      "number": 170,
+      "group": "C",
+      "title": "Phân tích cảm xúc trong hội thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-171",
+      "number": 171,
+      "group": "C",
+      "title": "Phân tích cảm xúc trong bình luận mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-172",
+      "number": 172,
+      "group": "C",
+      "title": "Phân tích cảm xúc trong đánh giá ứng dụng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-173",
+      "number": 173,
+      "group": "C",
+      "title": "Phân tích cảm xúc trong đánh giá phim",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-174",
+      "number": 174,
+      "group": "C",
+      "title": "Phân tích cảm xúc trong đánh giá sách",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-175",
+      "number": 175,
+      "group": "C",
+      "title": "Phân tích cảm xúc trong tin tức tài chính",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-176",
+      "number": 176,
+      "group": "C",
+      "title": "Phân tích cảm xúc trong phản hồi khách hàng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-177",
+      "number": 177,
+      "group": "C",
+      "title": "Phân tích cảm xúc trong văn bản pháp lý (thái độ của bên liên quan)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-178",
+      "number": 178,
+      "group": "C",
+      "title": "Phát hiện cảm xúc (emotion detection) vui – buồn – giận – sợ – ngạc nhiên – ghê tởm",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-179",
+      "number": 179,
+      "group": "C",
+      "title": "Phát hiện cảm xúc trong văn bản mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-180",
+      "number": 180,
+      "group": "C",
+      "title": "Phát hiện cảm xúc trong hội thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-181",
+      "number": 181,
+      "group": "C",
+      "title": "Phát hiện cảm xúc trong giọng nói (speech emotion recognition)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-182",
+      "number": 182,
+      "group": "C",
+      "title": "Phát hiện cảm xúc trong âm nhạc lời Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-183",
+      "number": 183,
+      "group": "C",
+      "title": "Phân loại thái độ (stance detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-184",
+      "number": 184,
+      "group": "C",
+      "title": "Phân loại lập trường chính trị",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-185",
+      "number": 185,
+      "group": "C",
+      "title": "Phân loại lập trường với một chủ đề cụ thể",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-186",
+      "number": 186,
+      "group": "C",
+      "title": "Phát hiện ngôn từ thù địch (hate speech detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-187",
+      "number": 187,
+      "group": "C",
+      "title": "Phát hiện ngôn từ xúc phạm (offensive language detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-188",
+      "number": 188,
+      "group": "C",
+      "title": "Phát hiện ngôn từ thù địch theo mục tiêu (targeted hate speech)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-189",
+      "number": 189,
+      "group": "C",
+      "title": "Phát hiện ngôn từ thù địch theo vùng miền",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-190",
+      "number": 190,
+      "group": "C",
+      "title": "Phát hiện ngôn từ thù địch trong bình luận doanh nghiệp",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-191",
+      "number": 191,
+      "group": "C",
+      "title": "Phát hiện ngôn từ thù địch trong mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-192",
+      "number": 192,
+      "group": "C",
+      "title": "Phát hiện ngôn từ thù địch trong tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-193",
+      "number": 193,
+      "group": "C",
+      "title": "Phát hiện ngôn từ thù địch trong hội thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-194",
+      "number": 194,
+      "group": "C",
+      "title": "Phát hiện nội dung độc hại (toxic content detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-195",
+      "number": 195,
+      "group": "C",
+      "title": "Phát hiện nội dung khiêu dâm / không phù hợp",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-196",
+      "number": 196,
+      "group": "C",
+      "title": "Phát hiện tin giả (fake news detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-197",
+      "number": 197,
+      "group": "C",
+      "title": "Phát hiện tin giả trong tin tức chính trị",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-198",
+      "number": 198,
+      "group": "C",
+      "title": "Phát hiện tin giả trong tin tức y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-199",
+      "number": 199,
+      "group": "C",
+      "title": "Phát hiện tin giả trên mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-200",
+      "number": 200,
+      "group": "C",
+      "title": "Phát hiện tin giả trong bối cảnh COVID-19",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-201",
+      "number": 201,
+      "group": "C",
+      "title": "Phát hiện tin đồn (rumor detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-202",
+      "number": 202,
+      "group": "C",
+      "title": "Phát hiện thông tin sai lệch (misinformation detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-203",
+      "number": 203,
+      "group": "C",
+      "title": "Kiểm chứng thông tin (fact-checking)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-204",
+      "number": 204,
+      "group": "C",
+      "title": "Kiểm chứng thông tin đa miền",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-205",
+      "number": 205,
+      "group": "C",
+      "title": "Kiểm chứng thông tin trong tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-206",
+      "number": 206,
+      "group": "C",
+      "title": "Kiểm chứng thông tin trong mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-207",
+      "number": 207,
+      "group": "C",
+      "title": "Phân loại ý định (intent detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-208",
+      "number": 208,
+      "group": "C",
+      "title": "Phân loại ý định người dùng chatbot",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-209",
+      "number": 209,
+      "group": "C",
+      "title": "Phân loại ý định tìm kiếm",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-210",
+      "number": 210,
+      "group": "C",
+      "title": "Phân loại ý định mua hàng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-211",
+      "number": 211,
+      "group": "C",
+      "title": "Phân loại ý định đặt vé / đặt phòng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-212",
+      "number": 212,
+      "group": "C",
+      "title": "Phân loại ý định khiếu nại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-213",
+      "number": 213,
+      "group": "C",
+      "title": "Phân loại ý định hỏi đáp",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-214",
+      "number": 214,
+      "group": "C",
+      "title": "Phân loại ý định trong hội thoại đa lượt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-215",
+      "number": 215,
+      "group": "C",
+      "title": "Phân loại ý định trong văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-216",
+      "number": 216,
+      "group": "C",
+      "title": "Phân loại mức độ khẩn cấp của văn bản",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-217",
+      "number": 217,
+      "group": "C",
+      "title": "Phân loại mức độ ưu tiên của email / ticket",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-218",
+      "number": 218,
+      "group": "C",
+      "title": "Phân loại văn bản theo độ tuổi người đọc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-219",
+      "number": 219,
+      "group": "C",
+      "title": "Phân loại văn bản theo trình độ đọc hiểu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-220",
+      "number": 220,
+      "group": "C",
+      "title": "Phân loại văn bản theo mức độ trang trọng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-221",
+      "number": 221,
+      "group": "D",
+      "title": "Trích xuất từ khóa (keyword extraction)",
+      "status": "baseline",
+      "method": "keyword-frequency"
+    },
+    {
+      "id": "VI-222",
+      "number": 222,
+      "group": "D",
+      "title": "Trích xuất cụm từ khóa (keyphrase extraction)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-223",
+      "number": 223,
+      "group": "D",
+      "title": "Trích xuất từ khóa từ tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-224",
+      "number": 224,
+      "group": "D",
+      "title": "Trích xuất từ khóa từ văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-225",
+      "number": 225,
+      "group": "D",
+      "title": "Trích xuất từ khóa từ bài báo khoa học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-226",
+      "number": 226,
+      "group": "D",
+      "title": "Trích xuất từ khóa từ mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-227",
+      "number": 227,
+      "group": "D",
+      "title": "Trích xuất quan hệ giữa thực thể (relation extraction)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-228",
+      "number": 228,
+      "group": "D",
+      "title": "Trích xuất quan hệ người – tổ chức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-229",
+      "number": 229,
+      "group": "D",
+      "title": "Trích xuất quan hệ tổ chức – địa điểm",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-230",
+      "number": 230,
+      "group": "D",
+      "title": "Trích xuất quan hệ thời gian",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-231",
+      "number": 231,
+      "group": "D",
+      "title": "Trích xuất quan hệ nhân quả",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-232",
+      "number": 232,
+      "group": "D",
+      "title": "Trích xuất quan hệ pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-233",
+      "number": 233,
+      "group": "D",
+      "title": "Trích xuất quan hệ y tế (thuốc – bệnh)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-234",
+      "number": 234,
+      "group": "D",
+      "title": "Trích xuất quan hệ tài chính",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-235",
+      "number": 235,
+      "group": "D",
+      "title": "Trích xuất sự kiện (event extraction)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-236",
+      "number": 236,
+      "group": "D",
+      "title": "Trích xuất sự kiện chính trị",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-237",
+      "number": 237,
+      "group": "D",
+      "title": "Trích xuất sự kiện kinh tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-238",
+      "number": 238,
+      "group": "D",
+      "title": "Trích xuất sự kiện y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-239",
+      "number": 239,
+      "group": "D",
+      "title": "Trích xuất sự kiện pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-240",
+      "number": 240,
+      "group": "D",
+      "title": "Trích xuất sự kiện thể thao",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-241",
+      "number": 241,
+      "group": "D",
+      "title": "Trích xuất sự kiện thiên tai",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-242",
+      "number": 242,
+      "group": "D",
+      "title": "Trích xuất sự kiện tai nạn giao thông",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-243",
+      "number": 243,
+      "group": "D",
+      "title": "Trích xuất vai trò sự kiện (event argument extraction)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-244",
+      "number": 244,
+      "group": "D",
+      "title": "Trích xuất thời gian sự kiện (temporal extraction)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-245",
+      "number": 245,
+      "group": "D",
+      "title": "Trích xuất địa điểm sự kiện",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-246",
+      "number": 246,
+      "group": "D",
+      "title": "Trích xuất thông tin liên hệ (email, số điện thoại, địa chỉ)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-247",
+      "number": 247,
+      "group": "D",
+      "title": "Trích xuất thông tin từ CV / hồ sơ xin việc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-248",
+      "number": 248,
+      "group": "D",
+      "title": "Trích xuất thông tin từ hóa đơn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-249",
+      "number": 249,
+      "group": "D",
+      "title": "Trích xuất thông tin từ hợp đồng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-250",
+      "number": 250,
+      "group": "D",
+      "title": "Trích xuất thông tin từ báo cáo tài chính",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-251",
+      "number": 251,
+      "group": "D",
+      "title": "Trích xuất thông tin từ đơn thuốc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-252",
+      "number": 252,
+      "group": "D",
+      "title": "Trích xuất thông tin từ hồ sơ bệnh án",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-253",
+      "number": 253,
+      "group": "D",
+      "title": "Trích xuất thông tin từ văn bản luật giao thông",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-254",
+      "number": 254,
+      "group": "D",
+      "title": "Trích xuất thông tin từ biên bản vi phạm",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-255",
+      "number": 255,
+      "group": "D",
+      "title": "Trích xuất thông tin từ tin đăng tuyển dụng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-256",
+      "number": 256,
+      "group": "D",
+      "title": "Trích xuất kỹ năng từ mô tả công việc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-257",
+      "number": 257,
+      "group": "D",
+      "title": "Trích xuất yêu cầu công việc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-258",
+      "number": 258,
+      "group": "D",
+      "title": "Trích xuất mức lương từ tin tuyển dụng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-259",
+      "number": 259,
+      "group": "D",
+      "title": "Trích xuất thông tin sản phẩm từ mô tả",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-260",
+      "number": 260,
+      "group": "D",
+      "title": "Trích xuất thông số kỹ thuật",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-261",
+      "number": 261,
+      "group": "D",
+      "title": "Xây dựng knowledge graph từ văn bản tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-262",
+      "number": 262,
+      "group": "D",
+      "title": "Knowledge graph pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-263",
+      "number": 263,
+      "group": "D",
+      "title": "Knowledge graph y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-264",
+      "number": 264,
+      "group": "D",
+      "title": "Knowledge graph tài chính",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-265",
+      "number": 265,
+      "group": "D",
+      "title": "Knowledge graph tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-266",
+      "number": 266,
+      "group": "D",
+      "title": "Knowledge graph học thuật",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-267",
+      "number": 267,
+      "group": "D",
+      "title": "Liên kết knowledge graph với DBpedia / Wikidata",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-268",
+      "number": 268,
+      "group": "D",
+      "title": "Hoàn thiện knowledge graph (knowledge graph completion)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-269",
+      "number": 269,
+      "group": "D",
+      "title": "Truy vấn knowledge graph bằng ngôn ngữ tự nhiên",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-270",
+      "number": 270,
+      "group": "D",
+      "title": "Sinh câu hỏi từ knowledge graph",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-271",
+      "number": 271,
+      "group": "D",
+      "title": "Tóm tắt đồ thị tri thức (graph summarization)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-272",
+      "number": 272,
+      "group": "D",
+      "title": "Nhận diện mẫu thực thể – quan hệ (entity-relation pattern mining)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-273",
+      "number": 273,
+      "group": "D",
+      "title": "Phát hiện quan hệ mới (open relation extraction)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-274",
+      "number": 274,
+      "group": "D",
+      "title": "Trích xuất thuộc tính thực thể (attribute extraction)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-275",
+      "number": 275,
+      "group": "D",
+      "title": "Trích xuất giá trị thuộc tính từ văn bản",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-276",
+      "number": 276,
+      "group": "D",
+      "title": "Chuẩn hóa giá trị thuộc tính",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-277",
+      "number": 277,
+      "group": "D",
+      "title": "Liên kết thuộc tính với ontology",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-278",
+      "number": 278,
+      "group": "D",
+      "title": "Ánh xạ lược đồ (schema mapping) từ văn bản sang cơ sở dữ liệu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-279",
+      "number": 279,
+      "group": "D",
+      "title": "Trích xuất bảng từ văn bản (table extraction)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-280",
+      "number": 280,
+      "group": "D",
+      "title": "Hiểu bảng (table understanding)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-281",
+      "number": 281,
+      "group": "E",
+      "title": "Hỏi đáp đọc hiểu (machine reading comprehension – MRC)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-282",
+      "number": 282,
+      "group": "E",
+      "title": "MRC trên Wikipedia tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-283",
+      "number": 283,
+      "group": "E",
+      "title": "MRC trên tin tức y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-284",
+      "number": 284,
+      "group": "E",
+      "title": "MRC trên văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-285",
+      "number": 285,
+      "group": "E",
+      "title": "MRC trên văn bản lịch sử",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-286",
+      "number": 286,
+      "group": "E",
+      "title": "MRC trên văn bản khoa học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-287",
+      "number": 287,
+      "group": "E",
+      "title": "MRC trắc nghiệm (multiple-choice MRC)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-288",
+      "number": 288,
+      "group": "E",
+      "title": "MRC trích xuất (extractive MRC)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-289",
+      "number": 289,
+      "group": "E",
+      "title": "MRC sinh (generative MRC)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-290",
+      "number": 290,
+      "group": "E",
+      "title": "MRC đa tài liệu (multi-document MRC)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-291",
+      "number": 291,
+      "group": "E",
+      "title": "MRC đa bảng (table MRC)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-292",
+      "number": 292,
+      "group": "E",
+      "title": "MRC đa hình ảnh (multimodal MRC)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-293",
+      "number": 293,
+      "group": "E",
+      "title": "Hỏi đáp mở (open-domain QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-294",
+      "number": 294,
+      "group": "E",
+      "title": "Hỏi đáp đóng (closed-domain QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-295",
+      "number": 295,
+      "group": "E",
+      "title": "Hỏi đáp trên Wikipedia",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-296",
+      "number": 296,
+      "group": "E",
+      "title": "Hỏi đáp trên cơ sở dữ liệu (database QA / Text-to-SQL)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-297",
+      "number": 297,
+      "group": "E",
+      "title": "Hỏi đáp trên bảng (table QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-298",
+      "number": 298,
+      "group": "E",
+      "title": "Hỏi đáp trên knowledge graph (KGQA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-299",
+      "number": 299,
+      "group": "E",
+      "title": "Hỏi đáp pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-300",
+      "number": 300,
+      "group": "E",
+      "title": "Hỏi đáp luật giao thông",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-301",
+      "number": 301,
+      "group": "E",
+      "title": "Hỏi đáp luật doanh nghiệp",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-302",
+      "number": 302,
+      "group": "E",
+      "title": "Hỏi đáp luật lao động",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-303",
+      "number": 303,
+      "group": "E",
+      "title": "Hỏi đáp y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-304",
+      "number": 304,
+      "group": "E",
+      "title": "Hỏi đáp sức khỏe tâm lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-305",
+      "number": 305,
+      "group": "E",
+      "title": "Hỏi đáp dinh dưỡng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-306",
+      "number": 306,
+      "group": "E",
+      "title": "Hỏi đáp thuốc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-307",
+      "number": 307,
+      "group": "E",
+      "title": "Hỏi đáp tài chính – ngân hàng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-308",
+      "number": 308,
+      "group": "E",
+      "title": "Hỏi đáp bảo hiểm",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-309",
+      "number": 309,
+      "group": "E",
+      "title": "Hỏi đáp tuyển sinh / giáo dục",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-310",
+      "number": 310,
+      "group": "E",
+      "title": "Hỏi đáp du lịch",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-311",
+      "number": 311,
+      "group": "E",
+      "title": "Hỏi đáp ẩm thực",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-312",
+      "number": 312,
+      "group": "E",
+      "title": "Hỏi đáp thời tiết",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-313",
+      "number": 313,
+      "group": "E",
+      "title": "Hỏi đáp giao thông",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-314",
+      "number": 314,
+      "group": "E",
+      "title": "Hỏi đáp chăm sóc khách hàng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-315",
+      "number": 315,
+      "group": "E",
+      "title": "Hỏi đáp kỹ thuật",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-316",
+      "number": 316,
+      "group": "E",
+      "title": "Hỏi đáp lập trình",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-317",
+      "number": 317,
+      "group": "E",
+      "title": "Hỏi đáp toán học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-318",
+      "number": 318,
+      "group": "E",
+      "title": "Hỏi đáp vật lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-319",
+      "number": 319,
+      "group": "E",
+      "title": "Hỏi đáp hóa học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-320",
+      "number": 320,
+      "group": "E",
+      "title": "Hỏi đáp sinh học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-321",
+      "number": 321,
+      "group": "E",
+      "title": "Hỏi đáp lịch sử",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-322",
+      "number": 322,
+      "group": "E",
+      "title": "Hỏi đáp địa lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-323",
+      "number": 323,
+      "group": "E",
+      "title": "Hỏi đáp văn học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-324",
+      "number": 324,
+      "group": "E",
+      "title": "Hỏi đáp triết học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-325",
+      "number": 325,
+      "group": "E",
+      "title": "Hỏi đáp kiến thức chung (general knowledge QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-326",
+      "number": 326,
+      "group": "E",
+      "title": "Hỏi đáp suy luận số học (numerical reasoning QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-327",
+      "number": 327,
+      "group": "E",
+      "title": "Hỏi đáp suy luận thời gian (temporal reasoning QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-328",
+      "number": 328,
+      "group": "E",
+      "title": "Hỏi đáp suy luận không gian (spatial reasoning QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-329",
+      "number": 329,
+      "group": "E",
+      "title": "Hỏi đáp suy luận vật lý (physics reasoning QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-330",
+      "number": 330,
+      "group": "E",
+      "title": "Hỏi đáp suy luận logic (logical reasoning QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-331",
+      "number": 331,
+      "group": "E",
+      "title": "Hỏi đáp suy luận đa bước (multi-hop QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-332",
+      "number": 332,
+      "group": "E",
+      "title": "Hỏi đáp suy luận nguyên nhân – kết quả",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-333",
+      "number": 333,
+      "group": "E",
+      "title": "Hỏi đáp suy luận so sánh",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-334",
+      "number": 334,
+      "group": "E",
+      "title": "Hỏi đáp suy luận trái ngược",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-335",
+      "number": 335,
+      "group": "E",
+      "title": "Hỏi đáp suy luận với ngữ cảnh dài",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-336",
+      "number": 336,
+      "group": "E",
+      "title": "Hỏi đáp hội thoại (conversational QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-337",
+      "number": 337,
+      "group": "E",
+      "title": "Hỏi đáp đa lượt (multi-turn QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-338",
+      "number": 338,
+      "group": "E",
+      "title": "Hỏi đáp có trích dẫn nguồn (QA with evidence)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-339",
+      "number": 339,
+      "group": "E",
+      "title": "Hỏi đáp có giải thích (explainable QA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-340",
+      "number": 340,
+      "group": "E",
+      "title": "Sinh câu hỏi từ văn bản (question generation)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-341",
+      "number": 341,
+      "group": "E",
+      "title": "Sinh câu hỏi từ đoạn văn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-342",
+      "number": 342,
+      "group": "E",
+      "title": "Sinh câu hỏi từ bảng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-343",
+      "number": 343,
+      "group": "E",
+      "title": "Sinh câu hỏi từ knowledge graph",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-344",
+      "number": 344,
+      "group": "E",
+      "title": "Sinh câu hỏi trắc nghiệm",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-345",
+      "number": 345,
+      "group": "E",
+      "title": "Sinh câu hỏi tự luận",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-346",
+      "number": 346,
+      "group": "E",
+      "title": "Sinh cặp câu hỏi – câu trả lời (QAG)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-347",
+      "number": 347,
+      "group": "E",
+      "title": "Sinh câu hỏi cho giáo dục",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-348",
+      "number": 348,
+      "group": "E",
+      "title": "Sinh câu hỏi phỏng vấn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-349",
+      "number": 349,
+      "group": "E",
+      "title": "Sinh câu hỏi khảo sát",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-350",
+      "number": 350,
+      "group": "E",
+      "title": "Đánh giá chất lượng câu hỏi sinh tự động",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-351",
+      "number": 351,
+      "group": "F",
+      "title": "Tóm tắt văn bản trích xuất (extractive summarization)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-352",
+      "number": 352,
+      "group": "F",
+      "title": "Tóm tắt văn bản trừu tượng (abstractive summarization)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-353",
+      "number": 353,
+      "group": "F",
+      "title": "Tóm tắt tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-354",
+      "number": 354,
+      "group": "F",
+      "title": "Tóm tắt văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-355",
+      "number": 355,
+      "group": "F",
+      "title": "Tóm tắt văn bản y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-356",
+      "number": 356,
+      "group": "F",
+      "title": "Tóm tắt bài báo khoa học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-357",
+      "number": 357,
+      "group": "F",
+      "title": "Tóm tắt báo cáo tài chính",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-358",
+      "number": 358,
+      "group": "F",
+      "title": "Tóm tắt hội thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-359",
+      "number": 359,
+      "group": "F",
+      "title": "Tóm tắt cuộc họp",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-360",
+      "number": 360,
+      "group": "F",
+      "title": "Tóm tắt đa tài liệu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-361",
+      "number": 361,
+      "group": "F",
+      "title": "Tóm tắt có kiểm soát độ dài",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-362",
+      "number": 362,
+      "group": "F",
+      "title": "Tóm tắt theo truy vấn (query-focused summarization)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-363",
+      "number": 363,
+      "group": "F",
+      "title": "Tóm tắt đa phương thức (văn bản + hình ảnh)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-364",
+      "number": 364,
+      "group": "F",
+      "title": "Viết lại văn bản (text rewriting)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-365",
+      "number": 365,
+      "group": "F",
+      "title": "Paraphrase câu tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-366",
+      "number": 366,
+      "group": "F",
+      "title": "Paraphrase đoạn văn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-367",
+      "number": 367,
+      "group": "F",
+      "title": "Sinh paraphrase đa dạng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-368",
+      "number": 368,
+      "group": "F",
+      "title": "Phát hiện paraphrase (paraphrase identification)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-369",
+      "number": 369,
+      "group": "F",
+      "title": "Đơn giản hóa văn bản (text simplification)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-370",
+      "number": 370,
+      "group": "F",
+      "title": "Đơn giản hóa văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-371",
+      "number": 371,
+      "group": "F",
+      "title": "Đơn giản hóa văn bản y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-372",
+      "number": 372,
+      "group": "F",
+      "title": "Đơn giản hóa văn bản cho trẻ em",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-373",
+      "number": 373,
+      "group": "F",
+      "title": "Đơn giản hóa văn bản cho người nước ngoài",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-374",
+      "number": 374,
+      "group": "F",
+      "title": "Viết lại văn bản theo văn phong trang trọng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-375",
+      "number": 375,
+      "group": "F",
+      "title": "Viết lại văn bản theo văn phong thân mật",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-376",
+      "number": 376,
+      "group": "F",
+      "title": "Viết lại văn bản theo văn phong báo chí",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-377",
+      "number": 377,
+      "group": "F",
+      "title": "Viết lại văn bản theo văn phong học thuật",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-378",
+      "number": 378,
+      "group": "F",
+      "title": "Chuyển đổi văn nói sang văn viết",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-379",
+      "number": 379,
+      "group": "F",
+      "title": "Chuyển đổi văn viết sang văn nói",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-380",
+      "number": 380,
+      "group": "F",
+      "title": "Sinh tiêu đề cho văn bản (title generation)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-381",
+      "number": 381,
+      "group": "F",
+      "title": "Sinh tiêu đề tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-382",
+      "number": 382,
+      "group": "F",
+      "title": "Sinh tiêu đề bài báo khoa học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-383",
+      "number": 383,
+      "group": "F",
+      "title": "Sinh mô tả sản phẩm",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-384",
+      "number": 384,
+      "group": "F",
+      "title": "Sinh mô tả công việc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-385",
+      "number": 385,
+      "group": "F",
+      "title": "Sinh nội dung quảng cáo",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-386",
+      "number": 386,
+      "group": "F",
+      "title": "Sinh bài đăng mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-387",
+      "number": 387,
+      "group": "F",
+      "title": "Sinh email",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-388",
+      "number": 388,
+      "group": "F",
+      "title": "Sinh thư xin việc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-389",
+      "number": 389,
+      "group": "F",
+      "title": "Sinh CV từ thông tin có cấu trúc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-390",
+      "number": 390,
+      "group": "F",
+      "title": "Sinh hợp đồng đơn giản",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-391",
+      "number": 391,
+      "group": "F",
+      "title": "Sinh văn bản pháp lý mẫu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-392",
+      "number": 392,
+      "group": "F",
+      "title": "Sinh báo cáo từ dữ liệu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-393",
+      "number": 393,
+      "group": "F",
+      "title": "Sinh câu trả lời từ ngữ cảnh",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-394",
+      "number": 394,
+      "group": "F",
+      "title": "Sinh câu trả lời có trích dẫn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-395",
+      "number": 395,
+      "group": "F",
+      "title": "Sinh lời giải thích",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-396",
+      "number": 396,
+      "group": "F",
+      "title": "Sinh ví dụ minh họa",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-397",
+      "number": 397,
+      "group": "F",
+      "title": "Sinh câu chuyện ngắn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-398",
+      "number": 398,
+      "group": "F",
+      "title": "Sinh thơ tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-399",
+      "number": 399,
+      "group": "F",
+      "title": "Sinh lời bài hát",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-400",
+      "number": 400,
+      "group": "F",
+      "title": "Sinh kịch bản hội thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-401",
+      "number": 401,
+      "group": "F",
+      "title": "Sinh câu hỏi phỏng vấn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-402",
+      "number": 402,
+      "group": "F",
+      "title": "Sinh nội dung giáo dục",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-403",
+      "number": 403,
+      "group": "F",
+      "title": "Sinh bài tập trắc nghiệm",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-404",
+      "number": 404,
+      "group": "F",
+      "title": "Sinh đề thi tự động",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-405",
+      "number": 405,
+      "group": "F",
+      "title": "Sinh phản hồi đánh giá",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-406",
+      "number": 406,
+      "group": "F",
+      "title": "Sinh phản hồi khách hàng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-407",
+      "number": 407,
+      "group": "F",
+      "title": "Sinh phản hồi trên mạng xã hội",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-408",
+      "number": 408,
+      "group": "F",
+      "title": "Sinh nội dung cá nhân hóa",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-409",
+      "number": 409,
+      "group": "F",
+      "title": "Sinh văn bản quảng cáo cá nhân hóa",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-410",
+      "number": 410,
+      "group": "F",
+      "title": "Kiểm soát văn phong khi sinh văn bản",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-411",
+      "number": 411,
+      "group": "G",
+      "title": "Dịch máy Anh → Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-412",
+      "number": 412,
+      "group": "G",
+      "title": "Dịch máy Việt → Anh",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-413",
+      "number": 413,
+      "group": "G",
+      "title": "Dịch máy Trung → Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-414",
+      "number": 414,
+      "group": "G",
+      "title": "Dịch máy Việt → Trung",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-415",
+      "number": 415,
+      "group": "G",
+      "title": "Dịch máy Nhật → Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-416",
+      "number": 416,
+      "group": "G",
+      "title": "Dịch máy Hàn → Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-417",
+      "number": 417,
+      "group": "G",
+      "title": "Dịch máy Pháp → Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-418",
+      "number": 418,
+      "group": "G",
+      "title": "Dịch máy Việt → Pháp",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-419",
+      "number": 419,
+      "group": "G",
+      "title": "Dịch máy đa ngôn ngữ có tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-420",
+      "number": 420,
+      "group": "G",
+      "title": "Dịch máy y tế Anh – Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-421",
+      "number": 421,
+      "group": "G",
+      "title": "Dịch máy pháp lý Anh – Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-422",
+      "number": 422,
+      "group": "G",
+      "title": "Dịch máy pháp lý cấp tài liệu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-423",
+      "number": 423,
+      "group": "G",
+      "title": "Dịch máy tài chính – ngân hàng",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-424",
+      "number": 424,
+      "group": "G",
+      "title": "Dịch máy kỹ thuật",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-425",
+      "number": 425,
+      "group": "G",
+      "title": "Dịch máy văn học",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-426",
+      "number": 426,
+      "group": "G",
+      "title": "Dịch máy tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-427",
+      "number": 427,
+      "group": "G",
+      "title": "Dịch máy hội thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-428",
+      "number": 428,
+      "group": "G",
+      "title": "Dịch máy nói (speech translation)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-429",
+      "number": 429,
+      "group": "G",
+      "title": "Dịch máy theo miền (domain-specific MT)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-430",
+      "number": 430,
+      "group": "G",
+      "title": "Dịch máy ít tài nguyên (low-resource MT)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-431",
+      "number": 431,
+      "group": "G",
+      "title": "Dịch máy zero-shot cho tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-432",
+      "number": 432,
+      "group": "G",
+      "title": "Dịch máy few-shot cho tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-433",
+      "number": 433,
+      "group": "G",
+      "title": "Dịch máy có kiểm soát thuật ngữ",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-434",
+      "number": 434,
+      "group": "G",
+      "title": "Dịch máy có kiểm soát văn phong",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-435",
+      "number": 435,
+      "group": "G",
+      "title": "Dịch máy có kiểm soát độ dài",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-436",
+      "number": 436,
+      "group": "G",
+      "title": "Dịch máy có đảm bảo an toàn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-437",
+      "number": 437,
+      "group": "G",
+      "title": "Đánh giá chất lượng dịch máy (MT evaluation)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-438",
+      "number": 438,
+      "group": "G",
+      "title": "Ước lượng chất lượng dịch không tham chiếu (reference-free MT evaluation)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-439",
+      "number": 439,
+      "group": "G",
+      "title": "Phát hiện lỗi dịch máy",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-440",
+      "number": 440,
+      "group": "G",
+      "title": "Sửa lỗi dịch máy (automatic post-editing)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-441",
+      "number": 441,
+      "group": "G",
+      "title": "Dịch máy dựa trên ví dụ (example-based MT)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-442",
+      "number": 442,
+      "group": "G",
+      "title": "Dịch máy thống kê (statistical MT)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-443",
+      "number": 443,
+      "group": "G",
+      "title": "Dịch máy nơ-ron (neural MT)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-444",
+      "number": 444,
+      "group": "G",
+      "title": "Dịch máy dùng LLM",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-445",
+      "number": 445,
+      "group": "G",
+      "title": "Dịch máy đa phương thức (hình ảnh + văn bản)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-446",
+      "number": 446,
+      "group": "G",
+      "title": "Dịch máy văn bản pháp luật giao thông",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-447",
+      "number": 447,
+      "group": "G",
+      "title": "Dịch máy văn bản y khoa",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-448",
+      "number": 448,
+      "group": "G",
+      "title": "Dịch máy văn bản hành chính",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-449",
+      "number": 449,
+      "group": "G",
+      "title": "Dịch máy văn bản giáo dục",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-450",
+      "number": 450,
+      "group": "G",
+      "title": "Chuyển ngữ phương ngữ → tiếng Việt chuẩn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-451",
+      "number": 451,
+      "group": "H",
+      "title": "Nhận dạng tiếng nói (ASR) tổng quát",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-452",
+      "number": 452,
+      "group": "H",
+      "title": "ASR cho tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-453",
+      "number": 453,
+      "group": "H",
+      "title": "ASR cho hội thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-454",
+      "number": 454,
+      "group": "H",
+      "title": "ASR cho văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-455",
+      "number": 455,
+      "group": "H",
+      "title": "ASR cho y tế",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-456",
+      "number": 456,
+      "group": "H",
+      "title": "ASR cho phương ngữ Bắc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-457",
+      "number": 457,
+      "group": "H",
+      "title": "ASR cho phương ngữ Trung",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-458",
+      "number": 458,
+      "group": "H",
+      "title": "ASR cho phương ngữ Nam",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-459",
+      "number": 459,
+      "group": "H",
+      "title": "ASR cho giọng nói có nhiễu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-460",
+      "number": 460,
+      "group": "H",
+      "title": "ASR cho giọng nói trẻ em",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-461",
+      "number": 461,
+      "group": "H",
+      "title": "ASR cho giọng nói người già",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-462",
+      "number": 462,
+      "group": "H",
+      "title": "ASR cho giọng nói code-switching",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-463",
+      "number": 463,
+      "group": "H",
+      "title": "ASR trên thiết bị biên (on-device ASR)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-464",
+      "number": 464,
+      "group": "H",
+      "title": "Tổng hợp tiếng nói (TTS) tổng quát",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-465",
+      "number": 465,
+      "group": "H",
+      "title": "TTS cho tin tức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-466",
+      "number": 466,
+      "group": "H",
+      "title": "TTS cho hội thoại",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-467",
+      "number": 467,
+      "group": "H",
+      "title": "TTS cho văn bản pháp lý",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-468",
+      "number": 468,
+      "group": "H",
+      "title": "TTS cho giáo dục",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-469",
+      "number": 469,
+      "group": "H",
+      "title": "TTS đa giọng nói",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-470",
+      "number": 470,
+      "group": "H",
+      "title": "TTS cảm xúc",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-471",
+      "number": 471,
+      "group": "H",
+      "title": "TTS không lời (non-verbal TTS)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-472",
+      "number": 472,
+      "group": "H",
+      "title": "TTS cho người khiếm thị",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-473",
+      "number": 473,
+      "group": "H",
+      "title": "Chuyển đổi giọng nói (voice conversion)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-474",
+      "number": 474,
+      "group": "H",
+      "title": "Nhận diện người nói (speaker recognition)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-475",
+      "number": 475,
+      "group": "H",
+      "title": "Xác thực người nói (speaker verification)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-476",
+      "number": 476,
+      "group": "H",
+      "title": "Phân tách người nói (speaker diarization)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-477",
+      "number": 477,
+      "group": "H",
+      "title": "Nhận diện phương ngữ qua giọng nói",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-478",
+      "number": 478,
+      "group": "H",
+      "title": "Nhận diện cảm xúc qua giọng nói",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-479",
+      "number": 479,
+      "group": "H",
+      "title": "Đánh giá chất lượng giọng nói",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-480",
+      "number": 480,
+      "group": "H",
+      "title": "Phát hiện giọng nói giả mạo (spoofing detection)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-481",
+      "number": 481,
+      "group": "I",
+      "title": "Nhận dạng ký tự quang học (OCR) tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-482",
+      "number": 482,
+      "group": "I",
+      "title": "OCR cho văn bản scan",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-483",
+      "number": 483,
+      "group": "I",
+      "title": "OCR cho ảnh chụp tài liệu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-484",
+      "number": 484,
+      "group": "I",
+      "title": "OCR cho biển báo giao thông",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-485",
+      "number": 485,
+      "group": "I",
+      "title": "OCR cho hóa đơn",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-486",
+      "number": 486,
+      "group": "I",
+      "title": "OCR cho bảng biểu",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-487",
+      "number": 487,
+      "group": "I",
+      "title": "Hiểu tài liệu (document understanding) tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-488",
+      "number": 488,
+      "group": "I",
+      "title": "Hỏi đáp trên tài liệu scan",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-489",
+      "number": 489,
+      "group": "I",
+      "title": "Hỏi đáp trên biểu đồ",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-490",
+      "number": 490,
+      "group": "I",
+      "title": "Hỏi đáp trên infographic",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-491",
+      "number": 491,
+      "group": "I",
+      "title": "Mô tả hình ảnh bằng tiếng Việt (image captioning)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-492",
+      "number": 492,
+      "group": "I",
+      "title": "Sinh chú thích ảnh có kiểm soát",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-493",
+      "number": 493,
+      "group": "I",
+      "title": "Hỏi đáp về hình ảnh (visual question answering – VQA)",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-494",
+      "number": 494,
+      "group": "I",
+      "title": "VQA trên ảnh thông thường",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-495",
+      "number": 495,
+      "group": "I",
+      "title": "VQA trên biểu đồ",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-496",
+      "number": 496,
+      "group": "I",
+      "title": "VQA trên bản đồ",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-497",
+      "number": 497,
+      "group": "I",
+      "title": "Phân loại ảnh theo mô tả văn bản",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-498",
+      "number": 498,
+      "group": "I",
+      "title": "Truy xuất ảnh dựa trên văn bản tiếng Việt",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-499",
+      "number": 499,
+      "group": "I",
+      "title": "Đánh giá độ hữu ích của đánh giá đa phương thức",
+      "status": "planned",
+      "method": null
+    },
+    {
+      "id": "VI-500",
+      "number": 500,
+      "group": "I",
+      "title": "Kiểm chứng thông tin đa phương thức (văn bản + hình ảnh)",
+      "status": "planned",
+      "method": null
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+'use strict';
+const {tasks}=require('./catalog.json');
+const {inspect,execute,spanF1}=require('./core.cjs');
+function runTests(tasks,inspect,execute,spanF1){
+  let count=0;function eq(a,b){if(JSON.stringify(a)!==JSON.stringify(b))throw Error("Test failed "+JSON.stringify([a,b]));count++;}
+  const by=n=>tasks[n-1];eq(tasks.length,500);eq(tasks.map(t=>t.number),Array.from({length:500},(_,i)=>i+1));eq(tasks.filter(t=>t.status==="baseline").length,6);
+  eq(inspect("a\u0301😀").nfc,"á😀");eq(inspect("a\u0301😀").tokens[1].start,2);eq(inspect("😀 Việt").tokens[1].start,2);eq(execute(by(7),"a\u0301").output.text,"á");eq(execute(by(8),"Xin chào !").output.text,"Xin chào!");eq(execute(by(9),"VIỆT").output.text,"việt");eq(execute(by(9),"việt",{mode:"upper"}).output.text,"VIỆT");eq(execute(by(32),"Tôi học. Bạn đọc.").output.spans.length,2);eq(execute(by(36),"Đoạn 1\n\nĐoạn 2").output.spans.length,2);eq(execute(by(221),"Việt Nam Việt").output.items[0],{text:"việt",count:2});eq(execute(by(61),"Tôi học").status,"unsupported");eq(spanF1([{start:0,end:2}],[{start:0,end:2},{start:3,end:4}]).f1,2/3);
+  for(const [input,task,opt] of [[null,7,{}],["\ud800",7,{}],["abc",9,{mode:"bad"}],["abc",221,{top:0}]]){let fail=false;try{execute(by(task),input,opt)}catch{fail=true}eq(fail,true);}
+  for(const task of tasks){const out=execute(task,"Tiếng Việt");eq(out.status,task.status==="baseline"?"ok":"unsupported");}
+  return count;
+}
+console.log('PASS '+runTests(tasks,inspect,execute,spanF1)+' assertions');
