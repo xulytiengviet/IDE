@@ -22,3 +22,6 @@ Privacy: no telemetry, network or dependency install in core; outputs may includ
 
 ## Status
 Core test function executed in authoring JS runtime; run Node test in CI and native RSCode integration tests before release. No installer, no claim of production-grade NLP, no change to upstream licenses.
+
+## Pipeline v1
+`node cli.cjs pipeline examples/pipeline.json input.txt`. Stages are explicitly selected by stable task ID and options. Maximum 16 steps. Only text-producing stages can feed another stage; unsupported/incompatible stops the pipeline with exit 3, no partial success claim. Original input retained. Each stage records its own input offsets; alignment across changed representations is not implicit. Offset lookup is linear in input length plus emitted tokens. Example pipeline is NFC -> case normalization -> keyword-frequency baseline.

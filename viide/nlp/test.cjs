@@ -1,6 +1,6 @@
 'use strict';
 const {tasks}=require('./catalog.json');
-const {inspect,execute,spanF1}=require('./core.cjs');
+const {inspect,execute,spanF1,pipeline}=require('./core.cjs');
 function runTests(tasks,inspect,execute,spanF1){
   let count=0;function eq(a,b){if(JSON.stringify(a)!==JSON.stringify(b))throw Error("Test failed "+JSON.stringify([a,b]));count++;}
   const by=n=>tasks[n-1];eq(tasks.length,500);eq(tasks.map(t=>t.number),Array.from({length:500},(_,i)=>i+1));eq(tasks.filter(t=>t.status==="baseline").length,6);
@@ -10,3 +10,12 @@ function runTests(tasks,inspect,execute,spanF1){
   return count;
 }
 console.log('PASS '+runTests(tasks,inspect,execute,spanF1)+' assertions');
+
+const assert=require('node:assert/strict');
+assert.equal(pipeline(tasks,[{id:'VI-007'},{id:'VI-009',options:{mode:'upper'}}],'a\u0301').output.text,'Á');
+assert.equal(pipeline(tasks,[{id:'VI-061'}],'abc').status,'unsupported');
+assert.equal(pipeline(tasks,[{id:'VI-032'},{id:'VI-009'}],'abc').status,'incompatible');
+assert.equal(inspect('😀 tiếng').tokens[1].start,2);
+assert.equal(inspect('😀 tiếng').codePoints,7);
+assert.throws(()=>pipeline(tasks,[],'abc'));
+console.log('PASS 6 pipeline/offset assertions');

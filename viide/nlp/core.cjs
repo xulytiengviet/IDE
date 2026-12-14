@@ -2,10 +2,10 @@
 function inspect(raw){
   if(typeof raw!=="string"||raw.length>1000000)throw Error("E_INPUT: expected text <= 1M UTF-16 units");
   if(/[\uD800-\uDFFF]/u.test(raw))throw Error("E_UNICODE: unpaired surrogate");
-  const cp=[...raw], offsets=[0];for(const c of cp)offsets.push(offsets[offsets.length-1]+c.length);
-  const span=(a,b)=>{let p=offsets.indexOf(a),q=offsets.indexOf(b);if(p<0||q<0)throw Error("E_OFFSET");return {start:p,end:q,text:raw.slice(a,b)}};
+  const offsets=offsetsFor(raw);
+  const span=(a,b)=>{let p=offsets[a],q=offsets[b];if(p===undefined||q===undefined||p===0xffffffff||q===0xffffffff)throw Error("E_OFFSET");return {start:p,end:q,text:raw.slice(a,b)}};
   const tokens=[];for(const m of raw.matchAll(/[\p{L}\p{M}]+|\p{N}+|[^\s]/gu))tokens.push(span(m.index,m.index+m[0].length));
-  return {schema:"viide.text/1",raw,nfc:raw.normalize("NFC"),offsetUnit:"unicode-code-point",codePoints:cp.length,utf16Units:raw.length,tokens,tokenPolicy:"orthographic units; not lexical word segmentation"};
+  return {schema:"viide.text/1",raw,nfc:raw.normalize("NFC"),offsetUnit:"unicode-code-point",codePoints:offsets[raw.length],utf16Units:raw.length,tokens,tokenPolicy:"orthographic units; not lexical word segmentation"};
 }
 
 function execute(task,raw,options={}){
@@ -13,7 +13,7 @@ function execute(task,raw,options={}){
   const doc=inspect(raw);
   const result=(output,limitations=[])=>({schema:"viide.result/1",taskId:task.id,status:"ok",engine:"viide-baseline/0.1.0",method:task.method,input:doc,options,output,limitations});
   if(task.status!=="baseline")return {schema:"viide.result/1",taskId:task.id,status:"unsupported",engine:null,input:doc,output:null,limitations:["No registered implementation"]};
-  const spans=(segments)=>segments.map(s=>({start:[...raw.slice(0,s.index)].length,end:[...raw.slice(0,s.index+s.segment.length)].length,text:s.segment}));
+  const offsets=offsetsFor(raw);const spans=(segments)=>segments.map(s=>({start:offsets[s.index],end:offsets[s.index+s.segment.length],text:s.segment}));
   switch(task.method){
     case "unicode-nfc":return result({text:doc.nfc});
     case "punctuation-spacing":return result({text:raw.replace(/[ \t]+([,;:!?])/gu,"$1")},["Only horizontal whitespace preceding , ; : ! ?; no semantic punctuation inference"]);
@@ -30,4 +30,21 @@ function spanF1(gold,predicted){
   const g=new Set(gold.map(key)),p=new Set(predicted.map(key));let tp=0;for(const k of p)if(g.has(k))tp++;const precision=p.size?tp/p.size:0,recall=g.size?tp/g.size:0;
   return {tp,fp:p.size-tp,fn:g.size-tp,precision,recall,f1:precision+recall?2*precision*recall/(precision+recall):0};
 }
-module.exports={inspect,execute,spanF1};
+function offsetsFor(raw){const map=new Uint32Array(raw.length+1);map.fill(0xffffffff);let u=0,p=0;map[0]=0;for(const c of raw){u+=c.length;map[u]=++p;}return map;}
+function pipeline(tasks,steps,raw){
+  if(!Array.isArray(steps)||steps.length<1||steps.length>16)throw Error("E_PIPELINE_LENGTH");
+  const input=inspect(raw);const stages=[];let current=raw;
+  for(let i=0;i<steps.length;i++){
+    const step=steps[i];if(!step||typeof step.id!=="string")throw Error("E_PIPELINE_STEP");
+    const task=tasks.find(t=>t.id===step.id);
+    const stage=execute(task,current,step.options??{});
+    stages.push(stage);
+    if(stage.status!=="ok")return {schema:"viide.pipeline/1",status:"unsupported",input,stages,failedAt:i,output:null};
+    if(i<steps.length-1){
+      if(typeof stage.output.text!=="string")return {schema:"viide.pipeline/1",status:"incompatible",input,stages,failedAt:i,output:null};
+      current=stage.output.text;
+    }
+  }
+  return {schema:"viide.pipeline/1",status:"ok",input,stages,output:stages[stages.length-1].output,offsetPolicy:"Each stage offsets its own input; no implicit cross-stage alignment"};
+}
+module.exports={inspect,execute,spanF1,pipeline};
